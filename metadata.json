@@ -1,0 +1,6 @@
+{
+  "name": "MB FIRE INDIA",
+  "description": "Original 3D tactical battle royale game with Indian-inspired arenas, Gloo Wall deployment, Clash Squad 4v4, customizable operators, AI combatants, mobile touch controls, and Unity C# architecture reference.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
